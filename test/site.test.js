@@ -40,11 +40,11 @@ const ok = (m) => console.log('  ✔', m);
   ok('home button closes each app and frees the iframe');
 
   await pg.locator("#dock .app[data-id=about]").dispatchEvent("click"); await pg.waitForSelector('.about-card');
-  assert((await pg.textContent('.about-card')).includes('Alireza Yazdi')); await pg.screenshot({ path: '/tmp/claude-0/portfolio-about.png' }); ok('About panel shows the name');
+  assert((await pg.textContent('.about-card')).includes('Alireza Pour Hosein Yazdi')); await pg.screenshot({ path: '/tmp/claude-0/portfolio-about.png' }); ok('About panel shows the name');
   await pg.keyboard.press('Escape'); await pg.waitForSelector('#win', { state: 'hidden' });
 
   await pg.click('#lang'); assert.strictEqual(await pg.getAttribute('html', 'dir'), 'rtl');
-  assert((await pg.textContent('#name')).includes('علیرضا یزدی')); ok('Persian mode: RTL and Persian name'); await pg.click('#lang');
+  assert((await pg.getAttribute('#name', 'aria-label')) === 'علیرضا پورحسین یزدی'); ok('Persian mode: RTL and Persian name'); await pg.click('#lang');
 
   const m = await br.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
   const mp = await m.newPage(); mp.on('pageerror', (e) => errors.push('mobile pageerror: ' + e.message));

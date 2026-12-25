@@ -1,8 +1,8 @@
 /* Single source of truth for the portfolio. Edit here; nothing else needs touching. */
 window.PORTFOLIO = {
   profile: {
-    name: "Alireza Yazdi",
-    nameFa: "علیرضا یزدی",
+    name: "Alireza Pour Hosein Yazdi",
+    nameFa: "علیرضا پورحسین یزدی",
     email: "Alireza_Yazdi@nononick.ir",
     github: "https://github.com/alirezasyazdi941-hash",
     web: "https://nononick.ir",
