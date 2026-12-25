@@ -2,7 +2,7 @@
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;background:var(--bg) radial-gradient(1200px 700px at 70% 40%,#1a1440 0,#05060f 70%);color:var(--text);
+body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 15% 30%,#06142e 0,transparent 70%),radial-gradient(900px 600px at 85% 60%,#230a2a 0,transparent 70%) var(--bg);color:var(--text);
   font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Vazirmatn,Tahoma,"Noto Sans Arabic",system-ui,sans-serif;overflow-x:hidden}
 #galaxy{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
 .vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,#05060fcc 100%)}
