@@ -118,3 +118,10 @@ h1#name .word:nth-of-type(2){font-size:.84em;color:#ffdcae}
 h1#name.latin{font-size:clamp(38px,11vw,96px)}
 h1#name .ch{display:inline-block;position:relative;touch-action:none;cursor:grab;text-shadow:0 1px 0 #b9b2e8,0 2px 0 #a59ddb,0 3px 0 #918ace,0 4px 0 #7d75bd,0 5px 0 #6a62a8,0 6px 0 #575092,0 7px 0 #453f7a,0 8px 0 #342f61,0 9px 0 #252147,0 18px 24px #000,0 0 42px #8f7dff55}
 h1#name .ch.held{cursor:grabbing;z-index:9;color:#fff;text-shadow:0 1px 0 #ffd9a0,0 3px 0 #e0a860,0 5px 0 #b57f3f,0 7px 0 #8a5c28,0 9px 0 #5e3d19,0 30px 34px #000,0 0 36px #ffc56b}
+
+/* نشان ARPHY و جا شدن نام در هر اندازهٔ صفحه */
+.mark i{display:none}
+.mark b{position:static;width:auto;padding:6px 12px;border-radius:11px;font-size:13px;letter-spacing:1px;background:conic-gradient(from 200deg,#9d8bff,#ffcf9a,#6fe3ff,#9d8bff)}
+h1#name{font-size:clamp(40px,min(17vw,15vh),124px)}
+h1#name.latin{font-size:clamp(32px,min(11vw,13vh),96px)}
+@media(orientation:landscape) and (max-height:600px){h1#name{font-size:clamp(34px,min(9vw,19vh),96px)}h1#name .word{display:inline-block;margin-inline:.14em}}
